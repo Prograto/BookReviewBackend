@@ -1,0 +1,14 @@
+﻿services:
+  - name: bookworm-backend
+    type: web
+    env: node
+    plan: free
+    buildCommand: npm ci && npm run build
+    startCommand: npm start
+    envVars:
+      - key: MONGODB_URI
+        value: ""
+      - key: SESSION_SECRET
+        value: ""
+      - key: ALLOWED_ORIGINS
+        value: ""
